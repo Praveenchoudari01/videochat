@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>WebRTC Video Chat</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin: 20px; }
+    video { width: 45%; margin: 5px; border: 2px solid #444; border-radius: 8px; }
+    #controls { margin-top: 20px; }
+    button { margin: 5px; padding: 10px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h2>🔴 WebRTC 2-Way Video Chat</h2>
+  <video id="localVideo" autoplay muted playsinline></video>
+  <video id="remoteVideo" autoplay playsinline></video>
+
+  <div id="controls">
+    <button onclick="toggleMic()">🎤 Toggle Mic</button>
+    <button onclick="toggleCamera()">📷 Toggle Camera</button>
+    <button onclick="hangUp()">📴 Hang Up</button>
+    <button onclick="reconnect()">🔁 Reconnect</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
